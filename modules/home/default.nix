@@ -1,0 +1,7 @@
+{
+    ...
+}: {
+    extraModules = [
+        ./beer.nix
+    ];
+}

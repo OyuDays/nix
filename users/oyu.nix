@@ -20,7 +20,11 @@ in {
     };
 
     hjem = {
+        extraModules = [ ../modules/home ]
         clobberByDefault = true;
+
+        cfg.programs.beer.enable = true;
+
         users.oyu = {
             user = "oyu";
             directory = "/home/oyu";
@@ -60,6 +64,8 @@ in {
                 (python3.withPackages (python-pkgs: with python-pkgs; [
                     psutil
                 ]))
+                godot
+                blender
             ];
             files = {
                 ".gitconfig".source = dots + "/.gitconfig";

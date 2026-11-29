@@ -7,7 +7,7 @@
         ./tack.nix
         ./flatpak.nix
         ./fonts.nix
-        ./beer.nix
+        #./beer.nix
         ./theme.nix
     ];
 }

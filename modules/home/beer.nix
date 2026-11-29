@@ -2,11 +2,16 @@
     self,
     inputs,
     pkgs,
+    lib,
     ...
-}: {
-    hj = {
+}: let
+    cfg = config.cfg.programs.beer;
+in {
+    options.cfg.programs.beer.enable = libmkEnableOption "beer"
+    config = lib.mkIf cfg.enable {
         packages = [
-            (pkgs.callPackage "${inputs.beer}/nix/package.nix" { })
+            inputs.beer.packages.${pkgs.stdenv.hostPlatform.system}.default;
+            #(pkgs.callPackage "${inputs.beer}/nix/package.nix" { })
         ];
         xdg.config.files = {
             "beer/beer.toml" = {
@@ -46,13 +51,18 @@
                     };
                 };
             };
+            "xdg-terminals.list" = {
+                value = ''
+                    dev.notashelf.beer.desktop
+                ''
+            }
         };
     };
 
-    xdg.terminal-exec = {
-        enable = true;
-        settings.default = [
-            "dev.notashelf.beer.desktop"
-        ];
-    };
+#    xdg.terminal-exec = {
+#        enable = true;
+#        settings.default = [
+#            "dev.notashelf.beer.desktop"
+#        ];
+#    };
 }
