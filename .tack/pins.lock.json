@@ -1,6 +1,6 @@
 {
   "$declared": {
-    "beer": "git+https://forge.rysieko.pl/rysieko/beer.git",
+    "beer": "git+https://git.notashelf.dev/notashelf/beer.git",
     "hjem": "github:feel-co/hjem",
     "hjem-impure": "github:Rexcrazy804/hjem-impure",
     "nix-flatpak": "github:gmodena/nix-flatpak",
@@ -10,19 +10,20 @@
   },
   "beer": {
     "type": "git",
-    "url": "https://forge.rysieko.pl/rysieko/beer.git",
+    "url": "https://git.notashelf.dev/notashelf/beer.git",
     "ref": "HEAD",
-    "rev": "99bab4a3a97f4473e3ff0a6e53b3508ccecf8fc7",
-    "narHash": "sha256-UU94EUpCtmMlDrtj/Af/FJRbqQ8mfYRhcoP8zU+qDoo=",
-    "lastModified": 1795239696
+    "rev": "d706cf881f3b55519c41a23bf662da1cf53a73dd",
+    "narHash": "sha256-MruMnRtmRp54nJxdruktlw2b4fwxm9S9Te+ZzfFfGcc=",
+    "lastModified": 1795854097
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "2a28f37d253ea3866f85eabe482c68a84fc32ed5",
-    "narHash": "sha256-IjFbnKzAkaG+tiZxwpP5CfTYVNxKKYSMioLynWAaGd0=",
-    "lastModified": 1795054265
+    "rev": "d18b69ac5007602089b91714c194ce77dab7d10a",
+    "narHash": "sha256-1pa5tFqUKFkUtAap+wqET93Zvjc11lSN6EUeCXpk4yY=",
+    "lastModified": 1795817280,
+    "public": true
   },
   "hjem-impure": {
     "type": "github",
@@ -42,10 +43,10 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1124497.0bb8272318b4/nixexprs.tar.zst?lastModified=1795085501&rev=0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-    "rev": "0bb8272318b4ca41bf0edc6224df3e3e3046b70d",
-    "narHash": "sha256-kqy60mdSH4GQAv3kzSeefteaiCv9arf3P+auosZrpo0=",
-    "lastModified": 1795085501
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst?lastModified=1795761588&rev=78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk=",
+    "lastModified": 1795761588
   },
   "quickshell": {
     "type": "git",
@@ -59,8 +60,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "1424edc27b6e6f6d4f216410e0a2cc1419d96cb7",
-    "narHash": "sha256-z7m16oDAtHsgbBX6gadOpa6pGPXNEahjwyzPC0pbLvM=",
-    "lastModified": 1795064133
+    "rev": "056d382c19034d8f17035036da280d33b684319a",
+    "narHash": "sha256-/vlKLlNee7ZIw95mWvyNkEI7vtgykACFGlujcIGhn6o=",
+    "lastModified": 1795937355,
+    "public": true
   }
 }

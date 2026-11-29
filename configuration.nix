@@ -3,8 +3,7 @@
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 {
     config,
-    pkgs,
-    inputs,
+    pkgs, inputs,
     ...
 }: {
     imports = [
@@ -21,6 +20,8 @@
 
     nix.settings.experimental-features = [ "nix-command" "flakes" ];
     environment.systemPackages = with pkgs; [
+        #inputs.tack.packages.${pkgs.system}.default
+        tack
         neovim
         luarocks
         lua

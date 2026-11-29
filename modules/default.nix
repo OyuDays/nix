@@ -4,7 +4,7 @@
         ./hjem.nix
         ./hyprland.nix
         ./quickshell.nix
-        ./tack.nix
+        #./tack.nix
         ./flatpak.nix
         ./fonts.nix
         #./beer.nix

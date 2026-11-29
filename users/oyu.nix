@@ -20,10 +20,9 @@ in {
     };
 
     hjem = {
-        extraModules = [ ../modules/home ]
+        extraModules = [ ../modules/home ];
         clobberByDefault = true;
-
-        cfg.programs.beer.enable = true;
+        specialArgs = { inherit inputs; };
 
         users.oyu = {
             user = "oyu";
@@ -72,6 +71,9 @@ in {
                 ".config/quickshell".source = dots + "/quickshell";
                 ".config/hypr".source = dots + "/hypr";
                 ".config/nvim".source = dots + "/nvim";
+            };
+            cfg = {
+                programs.beer.enable = true;
             };
         };
     };

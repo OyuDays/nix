@@ -3,14 +3,15 @@
     inputs,
     pkgs,
     lib,
+    config,
     ...
 }: let
     cfg = config.cfg.programs.beer;
 in {
-    options.cfg.programs.beer.enable = libmkEnableOption "beer"
+    options.cfg.programs.beer.enable = lib.mkEnableOption "beer";
     config = lib.mkIf cfg.enable {
         packages = [
-            inputs.beer.packages.${pkgs.stdenv.hostPlatform.system}.default;
+            inputs.beer.packages.${pkgs.stdenv.hostPlatform.system}.default
             #(pkgs.callPackage "${inputs.beer}/nix/package.nix" { })
         ];
         xdg.config.files = {
@@ -51,11 +52,9 @@ in {
                     };
                 };
             };
-            "xdg-terminals.list" = {
-                value = ''
+            "xdg-terminals.list".text = ''
                     dev.notashelf.beer.desktop
-                ''
-            }
+                '';
         };
     };
 

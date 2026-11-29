@@ -1,7 +1,7 @@
 {
     ...
 }: {
-    extraModules = [
+    imports = [
         ./beer.nix
     ];
 }
