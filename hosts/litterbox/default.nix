@@ -18,7 +18,6 @@
     # Use latest kernel.
     boot.kernelPackages = pkgs.linuxPackages_latest;
 
-    nix.settings.experimental-features = [ "nix-command" "flakes" ];
     environment.systemPackages = with pkgs; [
         #inputs.tack.packages.${pkgs.system}.default
         tack

@@ -1,16 +1,15 @@
 {
-    description = "My NixOS Flake";
+    description = "the config";
 
     outputs = {self}: let
         inputs = import ./.tack;
+        lib = inputs.nixpkgs.lib;
     in {
-        nixosConfigurations.nixos = inputs.nixpkgs.lib.nixosSystem {
-            specialArgs = { inherit inputs; };
-            modules = [
-                ./configuration.nix
-                ./modules
-                ./users
-            ];
+        nixosModules.default = {
+            imports = [ ./modules ./users ];
+        };
+        nixosConfigurations = import ./hosts {
+            inherit self inputs lib;
         };
     };
 }
