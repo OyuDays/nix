@@ -72,7 +72,7 @@ in {
                 ".config/hypr".source = dots + "/hypr";
                 ".config/nvim".source = dots + "/nvim";
             };
-            cfg = {
+            cfg.modules.home = {
                 programs.beer.enable = true;
             };
         };

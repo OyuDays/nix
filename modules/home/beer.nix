@@ -6,9 +6,9 @@
     config,
     ...
 }: let
-    cfg = config.cfg.programs.beer;
+    cfg = config.cfg.modules.home.programs.beer;
 in {
-    options.cfg.programs.beer.enable = lib.mkEnableOption "beer";
+    options.cfg.modules.home.programs.beer.enable = lib.mkEnableOption "beer";
     config = lib.mkIf cfg.enable {
         packages = [
             inputs.beer.packages.${pkgs.stdenv.hostPlatform.system}.default

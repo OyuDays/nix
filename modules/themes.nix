@@ -3,6 +3,7 @@
     self,
     pkgs,
     lib,
+    config,
     ...
 }: {
     hj = {
@@ -49,7 +50,6 @@
             };
         };
     };
-
     environment.sessionVariables = {
         GTK_THEME = "Breeze-Dark";
         QT_QPA_PLATFORMTHEME = "qtengine";
@@ -59,6 +59,7 @@
         XCURSOR_SIZE = 24;
         XCURSOR_PATH = [ "${pkgs.volantes-cursors}/share/icons" ];
     };
+
 
     programs.dconf = {
         enable = true;
