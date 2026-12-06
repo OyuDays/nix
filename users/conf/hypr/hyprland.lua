@@ -248,8 +248,8 @@ hl.config({
         middle_click_paste = false,
         enable_anr_dialog = false,
 
-        enable_swallow = true,
-        swallow_regex = "dev.notashelf.beer"
+--        enable_swallow = true,
+--        swallow_regex = "dev.notashelf.beer"
     },
 })
 
