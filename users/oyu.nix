@@ -35,6 +35,7 @@ in {
             packages = with pkgs; [
                 prismlauncher
                 steam
+                gamescope
                 equibop
                 spotify
                 (wrapOBS {
