@@ -27,6 +27,7 @@ in {
         users.oyu = {
             user = "oyu";
             directory = "/home/oyu";
+            pronouns = "he/him";
             impure = {
                 enable = true;
                 dotsDir = dots;
