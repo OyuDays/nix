@@ -16,5 +16,6 @@ in {
             assertion = cfg != "";
             message = "please set your pronouns";
         } ];
+        environment.sessionVariables.XDG_PRONOUNS = cfg;
     };
 }
