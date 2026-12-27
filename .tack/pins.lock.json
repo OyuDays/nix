@@ -1,30 +1,30 @@
 {
   "$declared": {
-    "beer": "git+https://git.notashelf.dev/notashelf/beer",
+    "beer": "git+https://git.notashelf.dev/notashelf/beer.git",
     "hjem": "github:feel-co/hjem",
     "hjem-impure": "github:Rexcrazy804/hjem-impure",
     "nix-flatpak": "github:gmodena/nix-flatpak",
     "nixpkgs": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
-    "quickshell": "git+https://git.outfoxxed.me/outfoxxed/quickshell",
+    "quickshell": "git+https://git.outfoxxed.me/quickshell/quickshell.git",
     "tack": "github:manic-systems/tack"
   },
   "beer": {
     "type": "git",
-    "url": "https://git.notashelf.dev/notashelf/beer",
-    "ref": "refs/tags/0.17.0",
-    "rev": "1427fae6d15fb6b3118de5f3459c9813d8a8bcfe",
-    "narHash": "sha256-TDrt/BlV0AoKecO2yK9lnE9FOJ4m1/0ZE95Bl0IB5gg=",
-    "lastModified": 1795788762,
-    "tag": "0.17.0",
-    "version": "0.17.0"
+    "url": "https://git.notashelf.dev/notashelf/beer.git",
+    "ref": "refs/tags/0.19.0",
+    "rev": "0c72a35b4d8e35cfe3ea909b082b9c8efe7cd14f",
+    "narHash": "sha256-QY/+Zxu4jcOTjMOR9O1v22dFyp/ARGU4i/IvaNWjvY4=",
+    "lastModified": 1797610339,
+    "tag": "0.19.0",
+    "version": "0.19.0"
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "c16b1c02a27e93e6102c2b4814c521bc5127c652",
-    "narHash": "sha256-Np6rVRWsKrhy4C3B97fC1Ru7dQ7I7QHRWbiB+uVxj60=",
-    "lastModified": 1797214812,
+    "rev": "30de372598c69d4e9e60d8dc475b94ade5374f6d",
+    "narHash": "sha256-olKRa9I/qbBn7Al2xLxLUNc4Bv+vYikOXwHlxkswUTw=",
+    "lastModified": 1797908924,
     "public": true
   },
   "hjem-impure": {
@@ -45,14 +45,14 @@
   },
   "nixpkgs": {
     "type": "tarball",
-    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst?lastModified=1797460341&rev=23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
-    "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-    "lastModified": 1797460341
+    "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst?lastModified=1798271609&rev=08188e72276848880a783b2a36619fe3766f3173",
+    "rev": "08188e72276848880a783b2a36619fe3766f3173",
+    "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
+    "lastModified": 1798271609
   },
   "quickshell": {
     "type": "git",
-    "url": "https://git.outfoxxed.me/outfoxxed/quickshell",
+    "url": "https://git.outfoxxed.me/quickshell/quickshell.git",
     "ref": "HEAD",
     "rev": "9b0f339b19057f4731bf3b48293307d7ef241671",
     "narHash": "sha256-TiCGqLMpNIy7FERewgfKVluPsLVF96uc6x6xwZnMjdQ=",
@@ -62,9 +62,9 @@
     "type": "github",
     "owner": "manic-systems",
     "repo": "tack",
-    "rev": "9c920dc8906f9601065ee43f28672a4c16635b70",
-    "narHash": "sha256-U/CPLXRS5vsNLKGJz1OxwtF5lL1FtoL8Z7S4/agvSRU=",
-    "lastModified": 1797781091,
+    "rev": "1e4e4decf0a7ce63eaa5987d8d742f1f25155f05",
+    "narHash": "sha256-+gQDWkl4fR7eLwWRKIixNNaC0oUysghLT9Qp5DIqyHk=",
+    "lastModified": 1798094908,
     "public": true
   }
 }

@@ -62,7 +62,7 @@ url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
 url = "github:manic-systems/tack"
 
 [inputs.quickshell]
-url = "git+https://git.outfoxxed.me/outfoxxed/quickshell"
+url = "git+https://git.outfoxxed.me/quickshell/quickshell.git"
 
 [inputs.hjem]
 url = "github:feel-co/hjem"
@@ -74,6 +74,6 @@ url = "github:Rexcrazy804/hjem-impure"
 url = "github:gmodena/nix-flatpak"
 
 [inputs.beer]
-url = "git+https://git.notashelf.dev/notashelf/beer"
+url = "git+https://git.notashelf.dev/notashelf/beer.git"
 tag = "{version}"
 #url = "git+https://forge.rysieko.pl/rysieko/beer.git"

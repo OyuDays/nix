@@ -5,8 +5,8 @@
 python3Packages.buildPythonApplication {
     pname = "organize-music";
     version = "0.2.0";
+    pyproject = false;
 
-    format = "other";
     src = ./organize-music.py;
 
     dontBuild = true;

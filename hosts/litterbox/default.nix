@@ -96,7 +96,7 @@
             branch = "bleeding_edge";
         };
     };
-    nixpkgs.config.cudaSupport = true;
+    #nixpkgs.config.cudaSupport = true;
     services.xserver.videoDrivers = [ "nvidia" ];
 
     # Enable the KDE Plasma Desktop Environment.
