@@ -42,7 +42,6 @@ in {
                 (wrapOBS {
                     plugins = with obs-studio-plugins; [];
                 })
-                obs-cmd
                 mpv
                 nicotine-plus
                 gimp
@@ -52,12 +51,7 @@ in {
                 bat
                 picard
                 (callPackage ./scripts/organize-music.nix {})
-                slurp
-                grim
-                grimblast
-                rofi
                 wl-clipboard
-                wayfreeze
                 btop
                 alejandra
                 restic
@@ -71,11 +65,16 @@ in {
             files = {
                 ".gitconfig".source = dots + "/.gitconfig";
                 ".config/quickshell".source = dots + "/quickshell";
-                ".config/hypr".source = dots + "/hypr";
+                ".config/hypr/xdph.conf".source = dots + "/hypr/xdph.conf";
+                ".config/hypr/hyprpaper.conf".source = dots + "/hypr/hyprpaper.conf";
+                ".config/hypr/hyprlock.conf".source = dots + "/hypr/hyprlock.conf";
+                ".config/hypr/hyprland.conf".source = dots + "/hypr/hyprland.conf";
+                ".config/hypr/hypridle.conf".source = dots + "/hypr/hypridle.conf";
                 ".config/nvim".source = dots + "/nvim";
             };
             cfg.modules.home = {
                 programs.beer.enable = true;
+                hyprland.enable = true;
             };
         };
     };

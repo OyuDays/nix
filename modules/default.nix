@@ -8,6 +8,6 @@
         ./flatpak.nix
         ./fonts.nix
         #./beer.nix
-        ./themes.nix # TODO: replace with home
+        #./themes.nix # TODO: replace with home
     ];
 }
